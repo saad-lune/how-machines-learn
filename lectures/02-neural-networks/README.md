@@ -26,7 +26,3 @@ In **Train the MLP one step at a time**, use the green **Play** button below the
 2. Open the **≡** menu in the upper right and choose **Restart kernel**, then **Confirm Restart**. This resets the Python variables.
 3. After the notebook reconnects, open the command palette with **⌘K** or **Ctrl+K** and choose **Clear all outputs**. This clears any results Marimo restored from its cache.
 4. Start at the first cell and click its **▶** button or press **Shift+Enter**. Use each cell’s own button to reveal results in order. The **▶** button in the bottom-right corner runs the whole notebook.
-
-## Licenses
-
-See the [code license](assets/micrograd/LICENSE) and [image license](assets/LICENSE-CS231n.txt).

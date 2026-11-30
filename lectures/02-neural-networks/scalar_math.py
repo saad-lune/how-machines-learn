@@ -1,7 +1,4 @@
-"""Scalar operations used in the neuron walkthrough.
-
-See assets/micrograd/LICENSE for the MIT notice.
-"""
+"""Scalar operations used in the neuron walkthrough."""
 
 from math import tanh
 from xml.etree import ElementTree
